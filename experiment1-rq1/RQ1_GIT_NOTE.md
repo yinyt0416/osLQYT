@@ -9,9 +9,11 @@
 
 - `scripts/`：RQ1 运行脚本及 Serial 调度器
 - `subjects/rq1_subjects.tsv`：8 个已运行实验对象及参数
-- `evidence/rq1_summary_reported.tsv`：修复后单次重跑的结果汇总
-- `evidence/rq1_summary_checked.tsv`：汇总值与日志计数的核对表
-- `evidence/logs/`：16 份修复后单次重跑的 Period / Serial 原始运行日志
+- `evidence/runs/`：3 次独立运行的 48 份 Period / Serial 原始日志及逐轮汇总
+- `evidence/rq1_stats.tsv`：3 次运行的均值与样本标准差
+- `evidence/paper_vs_ours.tsv`：论文 Table 2 与本次结果的逐项比较
+- `evidence/rq1_schedule_counts.svg`：关键调度空间结果图
+- `README.md`、`ENVIRONMENT.md`、`RQ1_REPORT.md`：运行说明、环境快照和英文 RQ1 报告
 
 ## 运行方法
 
@@ -19,7 +21,6 @@
 
 ```bash
 docker pull wcventure/period:stable
-docker tag wcventure/period:stable period:latest
 ```
 
 在本目录运行：
@@ -35,15 +36,16 @@ bash run_queue.sh rq1
 已修正两处运行脚本问题：
 
 1. Serial 现在按 `iterPeriod - N + 1` 计算相对 bug depth，不再把 N=4、depth=3 的第 5、6 周期错误跳过。纯生成器回归中，`reorder_3` 固定切片为 30 个候选，`reorder_4` 为 384 个候选。
-2. 汇总脚本现在同时统计 `test NNNN:` 和 `test NNNN for prefix ...:`，`CS_bluetooth_driver` 两种模式的日志和汇总均为 205。
+2. 汇总脚本现在同时统计 `test NNNN:` 和 `test NNNN for prefix ...:`。3 次运行中，`CS_bluetooth_driver` Serial 均为 205，Period 为 205、205、210；每次汇总均与对应日志一致。
 
-2026-11-15 已在 Docker Desktop 4.99.0、Linux/WSL2 容器环境中完成一次修复后重跑，16 项均正常结束。关键回归结果为：`CS_reorder_3` Serial=30、`CS_reorder_4` Serial=384、`CS_bluetooth_driver` Period/Serial=205。两份汇总均已按新日志更新并核对一致。
+2026-11-15 至 2026-11-22 已在固定 Docker 镜像上完成 3 次独立运行，共 48 项，全部正常结束。分析脚本逐一核对了汇总与原始日志，并生成 mean ± sample standard deviation、Paper vs. Ours 和图表。
 
-本轮只完成一次运行，尚未满足课程“至少 3 次独立运行、均值 ± 标准差”的最终统计要求，因此仍作为阶段性证据，不作为最终论文结论。
+在所选 8 个 SCTBench 对象中，6 个线程数大于 2 的对象均显示 Period 比 Serial 探索更少的调度，支持论文 RQ1 主张。该结论仅适用于本次子集，不能替代论文对全部 36 个 SCTBench 对象的整体结论。
 
 ## 代码来源
 
 - 原项目：<https://github.com/wcventure/PERIOD>
-- 起始 commit：`cb8deb9a176e5bb292d70d46557dd61dc0e98069`
+- 官方镜像内 PERIOD commit：`b6f72a7b06d01ffa7114b640312873ec2578a5ea`
+- 前期记录的仓库参考 commit：`cb8deb9a176e5bb292d70d46557dd61dc0e98069`
 - 原项目许可证：MIT
 - `scripts/run_Serial.py` 基于 PERIOD 的 `run_PDS.py` 调整，用于 RQ1 的 Serial 对照。

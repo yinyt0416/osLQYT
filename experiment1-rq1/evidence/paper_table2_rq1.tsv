@@ -1,0 +1,17 @@
+subject	mode	paper_first_bug_sched	paper_schedules	paper_buggy_schedules	source
+CS_account	Period	2	65	26	PERIOD ICSE 2022 Table 2
+CS_account	Serial	4	136	56	PERIOD ICSE 2022 Table 2
+CS_lazy01	Period	3	39	12	PERIOD ICSE 2022 Table 2
+CS_lazy01	Serial	4	60	20	PERIOD ICSE 2022 Table 2
+CS_reorder_3	Period	6	27	6	PERIOD ICSE 2022 Table 2
+CS_reorder_3	Serial	10	30	10	PERIOD ICSE 2022 Table 2
+CS_twostage	Period	4	33	3	PERIOD ICSE 2022 Table 2
+CS_twostage	Serial	4	33	3	PERIOD ICSE 2022 Table 2
+CS_reorder_4	Period	9	100	12	PERIOD ICSE 2022 Table 2
+CS_reorder_4	Serial	37	384	90	PERIOD ICSE 2022 Table 2
+CS_bluetooth_driver	Period	9	205	9	PERIOD ICSE 2022 Table 2
+CS_bluetooth_driver	Serial	9	205	9	PERIOD ICSE 2022 Table 2
+CS_wronglock_3	Period	6	172	42	PERIOD ICSE 2022 Table 2
+CS_wronglock_3	Serial	26	1320	265	PERIOD ICSE 2022 Table 2
+CS_token_ring	Period	2	232	58	PERIOD ICSE 2022 Table 2
+CS_token_ring	Serial	7	2424	401	PERIOD ICSE 2022 Table 2

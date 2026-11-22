@@ -1,0 +1,18 @@
+subject	mode	runner	depth	budget	errors	schedules	first_bug_sched	duration_s	status	notes
+CS_account	Period	run_PDS.py	3	10000	26	65	10	11.887	BUGS_OK	rc=0
+CS_account	Serial	run_Serial.py	3	10000	56	136	4	23.734	BUGS_OK	rc=0; [Serial] N= 3 bugDepth= 3 period_limit= 5
+CS_lazy01	Period	run_PDS.py	3	10000	13	39	5	5.235	BUGS_OK	rc=0
+CS_lazy01	Serial	run_Serial.py	3	10000	20	60	4	7.913	BUGS_OK	rc=0; [Serial] N= 3 bugDepth= 3 period_limit= 5
+CS_reorder_3	Period	run_PDS.py	3	10000	6	27	6	2.705	BUGS_OK	rc=0
+CS_reorder_3	Serial	run_Serial.py	3	10000	10	30	10	3.874	BUGS_OK	rc=0; [Serial] N= 3 bugDepth= 3 period_limit= 5
+CS_twostage	Period	run_PDS.py	3	10000	2	33	4	1.369	BUGS_OK	rc=0
+CS_twostage	Serial	run_Serial.py	3	10000	2	33	4	1.301	BUGS_OK	rc=0; [Serial] N= 2 bugDepth= 3 period_limit= 4
+CS_reorder_4	Period	run_PDS.py	3	10000	12	100	9	6.557	BUGS_OK	rc=0
+CS_reorder_4	Serial	run_Serial.py	3	10000	90	384	47	46.722	BUGS_OK	rc=0; [Serial] N= 4 bugDepth= 3 period_limit= 6
+CS_bluetooth_driver	Period	run_PDS.py	3	10000	7	205	9	6.452	BUGS_OK	rc=0
+CS_bluetooth_driver	Serial	run_Serial.py	3	10000	7	205	9	6.725	BUGS_OK	rc=0; [Serial] N= 2 bugDepth= 3 period_limit= 4
+CS_wronglock_3	Period	run_PDS.py	3	10000	42	172	6	20.729	BUGS_OK	rc=0
+CS_wronglock_3	Serial	run_Serial.py	3	10000	468	1320	26	223.664	BUGS_OK	rc=0; [Serial] N= 4 bugDepth= 3 period_limit= 6
+CS_token_ring	Period	run_PDS.py	3	10000	55	232	2	26.549	BUGS_OK	rc=0
+CS_token_ring	Serial	run_Serial.py	3	10000	397	2424	7	236.408	BUGS_OK	rc=0; [Serial] N= 4 bugDepth= 3 period_limit= 6
+==== RQ1 DONE 2026-11-22T13:03:22+00:00 ====
