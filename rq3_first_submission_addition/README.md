@@ -1,5 +1,9 @@
 # PERIOD 实验三：RQ3 复现结果
 
+**RQ3 package version:** `v1.0`
+
+**Finalized:** 2026-11-29 (Asia/Shanghai)
+
 本目录记录 RQ3 中 Period 与 native 的运行开销对比，以及 CVE 手动复现和重复测量结果。
 
 ## 当前已完成
@@ -10,6 +14,7 @@
 - CVE-2017-6346 的 10 轮配对正式实验（7 轮有效，保留全部异常轮）；
 - 早期五轮实验已移入历史归档，不作为主结论；
 - SCTBench 的 race、IPB、IDB、PCT 基线正式实验（40/40 组合均有终态记录）；
+- reorder 系列规模敏感性扩展实验（5 个规模 × 5 轮，共 25 组配对实验）；
 - 运行脚本、结果 CSV 和 RQ3 报告。
 
 主要结果文件：
@@ -21,10 +26,30 @@ results/rq3/repeat10/rq3_repeat10_rounds.csv
 results/rq3/repeat10/rq3_repeat10_summary.json
 results/rq3/sctbench/phase_status.csv
 reports/rq3-sctbench-final.md
+results/rq3/extension/formal/rq3_scale_rounds.csv
+results/rq3/extension/formal/rq3_scale_summary.csv
+reports/rq3-extension-scale.md
 scripts/repeat_rq3.sh
 scripts/repeat10/run_rq3_repeat10.sh
 scripts/baselines/run_sctbench_rq3.sh
+scripts/extension/run_scale_extension_inside.sh
 ```
+
+## RQ3 Extension：reorder 规模敏感性
+
+该扩展不替代原始 RQ3，而是在相同 PERIOD 镜像和搜索协议下，引入
+`reorder_3`、`reorder_4`、`reorder_5`、`reorder_10` 和 `reorder_20`
+作为受控规模梯度。每个规模运行 5 轮，统一参数为 depth 3、schedule
+budget 10,000、PERIOD 单轮墙钟上限 60 秒。
+
+`reorder_3/4/5` 均完成 5/5 轮，slowdown 中位数分别为 `1.65x`、
+`4.75x` 和 `11.31x`。`reorder_10/20` 均为 0/5 完整结束，但在超时前
+仍暴露目标断言，首次缺陷调度位置中位数分别为 27 和 39。该结果支持的
+结论是：在当前配置下，完整搜索的预算边界位于 5 至 10 线程之间；超时
+轮次的 slowdown 仅能作为下界，不能当作完整运行比值。
+
+逐轮证据、环境信息和汇总见 `results/rq3/extension/formal/`，完整解释见
+`reports/rq3-extension-scale.md`。
 
 ## CVE-2017-6346 十轮配对正式实验
 

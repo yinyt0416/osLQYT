@@ -1,0 +1,6 @@
+subject,scale,total_rounds,valid_rounds,completion_rate,timeout_rounds,native_wall_median_s,period_wall_median_s,slowdown_median,slowdown_min,slowdown_max,schedules_median,first_bug_schedule_median,error_events_median,period_max_rss_median_kb
+reorder_3,3,5,5,1.0,0,1.034551,1.712104,1.6549,1.4482,2.1445,27.0,6.0,6.0,29820.0
+reorder_4,4,5,5,1.0,0,1.033111,4.863538,4.746,4.3186,5.0098,100.0,9.0,12.0,29964.0
+reorder_5,5,5,5,1.0,0,1.031805,11.67357,11.3137,9.869,12.3499,225.0,12.0,20.0,29984.0
+reorder_10,10,5,0,0.0,5,1.037815,NA,NA,NA,NA,1428.0,27.0,68.0,29816.0
+reorder_20,20,5,0,0.0,5,1.064053,NA,NA,NA,NA,135.0,39.0,44.0,29992.0
