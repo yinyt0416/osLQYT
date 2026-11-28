@@ -1,6 +1,6 @@
 # DONE vs TODO（实验三 / RQ3）
 
-更新时间：2026-11-21（Asia/Shanghai）
+更新时间：2026-11-21
 
 ## DONE
 

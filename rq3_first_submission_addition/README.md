@@ -2,7 +2,7 @@
 
 **RQ3 package version:** `v1.0`
 
-**Finalized:** 2026-11-29 (Asia/Shanghai)
+**Finalized:** 2026-11-29
 
 本目录记录 RQ3 中 Period 与 native 的运行开销对比，以及 CVE 手动复现和重复测量结果。
 

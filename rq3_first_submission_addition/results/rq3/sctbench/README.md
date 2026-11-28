@@ -6,8 +6,8 @@ This directory is a repository-ready evidence package for the completed RQ3 SCTB
 
 - All 40 tool/subject combinations have terminal records.
 - The `COMPLETE` marker is present.
-- Start: `2026-11-20T20:58:56Z` (2026-11-21 04:58:56, Asia/Shanghai).
-- Finish: `2026-11-21T10:25:33Z` (2026-11-21 18:25:33, Asia/Shanghai).
+- Start: `2026-11-20T20:58:56Z` (2026-11-21 04:58:56).
+- Finish: `2026-11-21T10:25:33Z` (2026-11-21 18:25:33).
 - SCTBench commit: `d59ab26ddaedcd575ffb6a1f5e9711f7d6d2d9f2`.
 - Kernel: `3.2.0-23-generic`; Python: `2.7.3`.
 
