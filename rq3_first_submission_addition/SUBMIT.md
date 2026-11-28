@@ -22,6 +22,7 @@ RQ3 与最终报告合并后的集成提交上创建。
 | `scripts/repeat10/` | 十轮配对实验的实际运行、计时与汇总脚本 |
 | `results/rq3/sctbench/` | SCTBench race/IPB/IDB/PCT 的完整状态、日志、原始输出与环境信息 |
 | `scripts/baselines/` | SCTBench 预检、对象清单和可断点续跑驱动 |
+| `reports/rq3-summary.md` | RQ3 基础、重复实验、基线与扩展的总览 |
 | `reports/rq3-sctbench-final.md` | SCTBench 最终结果与解释边界 |
 | `scripts/extension/` | 统一计时、规模实验和统计汇总脚本 |
 | `results/rq3/extension/formal/` | 5 个规模 × 5 轮的 CSV、日志与 provenance |
@@ -37,7 +38,8 @@ RQ3 与最终报告合并后的集成提交上创建。
 - `results/rq3/extension/pilot/`（仅预检，不作为正式结论）
 
 ```bash
-git add .gitignore README.md SUBMIT.md CHECKLIST.md report
+git add .gitignore README.md SUBMIT.md CHECKLIST.md
+git add reports/rq3-summary.md
 git add scripts/extension/
 git add results/rq3/extension/README.md
 git add results/rq3/extension/formal/

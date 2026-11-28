@@ -25,6 +25,7 @@ results/rq3/rq3_cve_manual.csv
 results/rq3/repeat10/rq3_repeat10_rounds.csv
 results/rq3/repeat10/rq3_repeat10_summary.json
 results/rq3/sctbench/phase_status.csv
+reports/rq3-summary.md
 reports/rq3-sctbench-final.md
 results/rq3/extension/formal/rq3_scale_rounds.csv
 results/rq3/extension/formal/rq3_scale_summary.csv
@@ -34,6 +35,10 @@ scripts/repeat10/run_rq3_repeat10.sh
 scripts/baselines/run_sctbench_rq3.sh
 scripts/extension/run_scale_extension_inside.sh
 ```
+
+报告目录的分工如下：`reports/rq3-summary.md` 是 RQ3 总览，
+`reports/rq3-sctbench-final.md` 记录 SCTBench 基线细节，
+`reports/rq3-extension-scale.md` 记录规模敏感性扩展细节。
 
 ## RQ3 Extension：reorder 规模敏感性
 
