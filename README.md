@@ -26,7 +26,9 @@ RQ1 的 `token_ring` 总调度数为 Period **232**、Serial **2424**；`wronglo
 ├── PERIOD_实验二_RQ2_git提交_2026-11-08/        RQ2 脚本、汇总和六基线结果
 ├── rq3_first_submission_addition/            RQ3 CVE、SCTBench 与规模实验
 ├── RQ3-GitHub-results-20261120/              九程序 RQ3 原始测量包
-├── RQ3-1129/                                 搜索深度实验报告、数据和图
+├── 01-RQ3-Depth-Extension-Submission/       搜索深度实验脚本、统计和报告
+├── 02-Raw-CS_*/                              搜索深度逐轮原始记录
+├── RQ3-1129/                                 搜索深度报告、数据和图
 └── .gitignore                                本地缓存与构建产物规则
 ```
 
@@ -102,7 +104,7 @@ docker exec -it period-rq3-local bash /tmp/rq3-repeat10/run_rq3_repeat10.sh
 | RQ2 PERIOD 与六基线 | `PERIOD_实验二_RQ2_git提交_2026-11-08/prior_results/`、`results/baselines/` | `summary_full_final.tsv`、六种基线 TSV、`结果表.md` |
 | RQ3 CVE 十轮配对 | `rq3_first_submission_addition/results/rq3/repeat10/` | `rq3_repeat10_rounds.csv`、`rq3_repeat10_summary.json` |
 | RQ3 线程规模扩展 | `rq3_first_submission_addition/results/rq3/extension/formal/logs/` | `rq3_scale_rounds.csv`、`rq3_scale_summary.csv` |
-| RQ3 九程序与深度实验 | `RQ3-GitHub-results-20261120/raw/`、`RQ3-1129/02-Raw-*`、`RQ3-1129/data/` | `RQ3-1129/scripts/`、`figures/` |
+| RQ3 九程序与深度实验 | `RQ3-GitHub-results-20261120/raw/`、`02-Raw-CS_*/`、`RQ3-1129/data/` | `01-RQ3-Depth-Extension-Submission/scripts/`、`RQ3-1129/scripts/`、`figures/` |
 
 ## 来源与贡献
 
