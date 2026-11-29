@@ -1,0 +1,3 @@
+{"completed": true, "program_error": false, "returncode": 0, "schedule": 1, "seconds": 0.013923585996963084, "timeout": false, "tool_error": false}
+{"completed": true, "program_error": false, "returncode": 0, "schedule": 2, "seconds": 0.013597113997093402, "timeout": false, "tool_error": false}
+{"completed": true, "program_error": true, "returncode": -6, "schedule": 3, "seconds": 0.01319628801138606, "timeout": false, "tool_error": false}
