@@ -1,0 +1,28 @@
+# Local editors, environments and generated build products.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.o
+*.so
+*.a
+*.exe
+
+# Local secrets and credentials.
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+
+# Large or temporary experiment products. Committed evidence directories
+# under the RQ packages are intentionally not ignored.
+third_party/
+tmp/
+chrome_qa/
+page*.png
