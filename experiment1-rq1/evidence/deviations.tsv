@@ -1,0 +1,13 @@
+item	paper_setting	our_setting	reason	likely_effect
+hardware	Intel Xeon Silver 4214	AMD Ryzen 9 8945HS (8 cores, 16 threads)	Course reproduction used available hardware	Runtime is not directly comparable; schedule counts should remain the primary RQ1 metric
+host_os	Ubuntu 18.04	Windows 22H2 host with Docker Desktop and WSL2	Available local host	Container user space matches the paper, but the kernel and virtualization layer differ
+kernel	Native Linux kernel	6.18.40.1-microsoft-standard-WSL2	Docker Desktop Linux backend	SCHED_DEADLINE behavior and timing may differ
+container_user_space	Not containerized in the paper	Ubuntu 18.04.5 container	Official PERIOD image provides reproducible dependencies	GCC and LLVM versions match the paper
+compiler	GCC 7.5 and LLVM 10.0	GCC 7.5.0 and Clang/LLVM 10.0	Provided by official image	No known compiler-version deviation
+period_source	Paper evaluation revision	Official image commit b6f72a7b06d01ffa7114b640312873ec2578a5ea	Official stable image was the runnable artifact	Image commit differs from separately recorded repository reference cb8deb9a...
+benchmark_scope	36 SCTBench programs	8 selected SCTBench programs	RQ1 branch scope and available runtime	Supports a scoped RQ1 judgment, not the paper-wide 38-vs-30 bug total
+repetitions	10 invocations per program	3 independent invocations per program	Course minimum and time constraint	Mean and sample standard deviation are reported, but uncertainty is higher
+depth_bound	3 on SCTBench	3	Matched paper configuration	No deviation
+schedule_budget	10000	10000	Matched paper configuration	No deviation
+timeout	Not reported as a per-item wall-clock cutoff	480 seconds per subject and mode	Prevents stalled local runs	No selected run timed out
+serial_runner	Serialized scheduler	ABI-corrected run_Serial.py using SBPSched	Stock run_OldPDS.py crashes with the official image c_uint16 shared-memory layout	Scheduler semantics are retained; ABI wrapper is a code deviation
