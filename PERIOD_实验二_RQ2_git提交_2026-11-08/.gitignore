@@ -18,6 +18,7 @@ results/**/logs/
 results/raw/
 !prior_results/**/*.log
 !prior_results/**/logs_sample/**
+!results/baselines/progress.log
 
 # Large / binary artifacts teammates should not commit
 *.tar
