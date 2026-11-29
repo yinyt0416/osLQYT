@@ -1,6 +1,6 @@
 # PERIOD: Controlled Concurrency Testing 论文复现
 
-**CS340 Research Paper Replication · 2026–2027**
+**CS340 Research Paper Replication 2026–2027**
 
 本项目复现 Wen 等人在 ICSE 2022 发表的 [Controlled Concurrency Testing via Periodical Scheduling](https://wcventure.github.io/pdf/ICSE2022_PERIOD.pdf)。我们围绕并发程序的**调度空间、缺陷检出和运行开销**组织实验，并进一步研究线程规模与搜索深度对 PERIOD 的影响。本文档只管理代码、脚本、实验数据和运行入口。
 
