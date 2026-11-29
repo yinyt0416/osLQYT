@@ -1,9 +1,0 @@
-{
-  "unique_primary_slots": 450,
-  "statuses": {
-    "OK": 400,
-    "TIMEOUT": 50
-  },
-  "slowdown_mean_and_sample_sd_match_committed_summary": true,
-  "scope": "CSV-level recheck; does not assert a new raw-log audit of the historical package"
-}
