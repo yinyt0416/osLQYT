@@ -1,0 +1,4 @@
+{"completed": true, "program_error": false, "returncode": 0, "schedule": 1, "seconds": 0.01474717099335976, "timeout": false, "tool_error": false}
+{"completed": true, "program_error": true, "returncode": -6, "schedule": 2, "seconds": 0.014730658003827557, "timeout": false, "tool_error": false}
+{"completed": true, "program_error": true, "returncode": -6, "schedule": 3, "seconds": 0.01467877700633835, "timeout": false, "tool_error": false}
+{"completed": true, "program_error": false, "returncode": 0, "schedule": 4, "seconds": 0.014471035989117809, "timeout": false, "tool_error": false}
