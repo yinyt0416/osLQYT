@@ -11,8 +11,8 @@
 
 - PRIOR 刷新：`summary_full_final.tsv`（含 TIMEOUT 部分结果）
 - Chess WithState：仅 POINTER + 状态笔记（**不**打进 ~142 MiB 完整 log）
-- **六基线仍全部 NOT_RUN**（需 Ubuntu 14.04/16.04 + Pin；本机 kernel 6.12 不可跑）
-- 今晚交付范围：**除六基线外**
+- 2026-11-08 当晚六基线还是 NOT_RUN。2026-11-16 已在 Ubuntu 14.04 客户机上跑完 31 个程序，见 `results/baselines/结果表.md`
+- 2026-11-29 用这张表做了检出互补和首次发现开销，没有新跑实验，见 `results/baselines/extension_2026-11-29/拓展说明.md`
 
 ## 重要：六基线需要旧内核 VM
 

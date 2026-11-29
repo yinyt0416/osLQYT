@@ -1,0 +1,32 @@
+subject	period_prior	any_baseline_found	baseline_tools
+CB_aget-bug2	no_number	0	
+CB_pbzip2-0.9.4	no_number	0	
+CB_stringbuffer	found	1	IPB,IDB,DFS,PCT,Random,Maple
+CS_account	found	1	IPB,IDB,DFS,PCT,Random,Maple
+CS_bluetooth_driver	found	1	IPB,IDB,DFS,PCT,Random
+CS_carter01	none	1	IPB,IDB,DFS,PCT,Random
+CS_circular_buffer	found	1	IPB,IDB,DFS,PCT,Random,Maple
+CS_deadlock01	none	1	IPB,IDB,DFS,PCT,Random
+CS_lazy01	found	1	IPB,IDB,DFS,PCT,Random,Maple
+CS_queue	found	1	IPB,IDB,DFS,PCT,Random,Maple
+CS_reorder_10	found	1	IDB,PCT
+CS_reorder_20	found	1	PCT
+CS_reorder_3	found	1	IPB,IDB,DFS,PCT,Random
+CS_reorder_4	found	1	IPB,IDB,PCT,Random
+CS_reorder_5	found	1	IDB,PCT,Random
+CS_stack	found	1	IPB,IDB,DFS,PCT,Random
+CS_token_ring	found	1	IPB,IDB,DFS,PCT,Random,Maple
+CS_twostage	found	1	IPB,IDB,DFS,PCT,Random,Maple
+CS_twostage_100	no_number	0	
+CS_wronglock	found	1	IDB,PCT,Random
+CS_wronglock_3	found	1	IPB,IDB,PCT,Random
+Chess_ILWSQ	found	1	PCT,Random
+Chess_ILWSQState	partial	1	IPB,IDB,Random
+Chess_StateWSQ	partial	1	IPB,IDB,Random
+Chess_WSQ	found	1	Maple
+Inspect_boundedBuffer	partial	0	
+Inspect_qsort_mt	no_number	1	IPB,IDB,PCT,Random
+SafeStack	none	0	
+Splash2_barnes	partial	1	IPB,IDB,DFS,PCT,Random,Maple
+Splash2_fft	no_number	1	IPB,IDB,DFS,PCT,Random
+Splash2_lu	no_number	1	IPB,IDB,DFS,PCT,Random

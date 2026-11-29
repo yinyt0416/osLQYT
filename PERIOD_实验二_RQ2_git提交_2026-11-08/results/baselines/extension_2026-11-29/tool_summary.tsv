@@ -1,0 +1,7 @@
+tool	programs	found	missed	failed	wall_capped	median_first_bug_schedule	first_bug_n	median_time_s
+IPB	31	20	11	0	17	9.0	20	322
+IDB	31	23	8	0	18	8	23	322
+DFS	31	15	16	0	21	8	15	322
+PCT	31	23	8	0	21	7	23	322
+Random	31	23	6	2	27	3	23	322
+Maple	31	9	22	0	5		0	6

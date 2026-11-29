@@ -1,0 +1,32 @@
+subject	IPB	IDB	DFS	PCT	Random	Maple	n_tools_found	only_tool
+CB_aget-bug2	0	0	0	0	FAIL	0	0	
+CB_pbzip2-0.9.4	0	0	0	0	FAIL	0	0	
+CB_stringbuffer	1	1	1	1	1	1	6	
+CS_account	1	1	1	1	1	1	6	
+CS_bluetooth_driver	1	1	1	1	1	0	5	
+CS_carter01	1	1	1	1	1	0	5	
+CS_circular_buffer	1	1	1	1	1	1	6	
+CS_deadlock01	1	1	1	1	1	0	5	
+CS_lazy01	1	1	1	1	1	1	6	
+CS_queue	1	1	1	1	1	1	6	
+CS_reorder_10	0	1	0	1	0	0	2	
+CS_reorder_20	0	0	0	1	0	0	1	PCT
+CS_reorder_3	1	1	1	1	1	0	5	
+CS_reorder_4	1	1	0	1	1	0	4	
+CS_reorder_5	0	1	0	1	1	0	3	
+CS_stack	1	1	1	1	1	0	5	
+CS_token_ring	1	1	1	1	1	1	6	
+CS_twostage	1	1	1	1	1	1	6	
+CS_twostage_100	0	0	0	0	0	0	0	
+CS_wronglock	0	1	0	1	1	0	3	
+CS_wronglock_3	1	1	0	1	1	0	4	
+Chess_ILWSQ	0	0	0	1	1	0	2	
+Chess_ILWSQState	1	1	0	0	1	0	3	
+Chess_StateWSQ	1	1	0	0	1	0	3	
+Chess_WSQ	0	0	0	0	0	1	1	Maple
+Inspect_boundedBuffer	0	0	0	0	0	0	0	
+Inspect_qsort_mt	1	1	0	1	1	0	4	
+SafeStack	0	0	0	0	0	0	0	
+Splash2_barnes	1	1	1	1	1	1	6	
+Splash2_fft	1	1	1	1	1	0	5	
+Splash2_lu	1	1	1	1	1	0	5	

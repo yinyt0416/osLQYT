@@ -3,7 +3,7 @@
 时间戳：2026-11-08 Asia/Shanghai  
 权威 SCTBench 汇总：`prior_results/summary_full_final.tsv`（含 TIMEOUT 部分结果；路径列多为容器内 `/out/logs/...`）  
 Chess WithState 长跑：`prior_results/chess_interlocked/`（POINTER + 状态笔记；**不**含 ~142 MiB 完整 log）  
-**六基线**：见 `DONE_vs_TODO_baselines.md` —— 仍全部 **NOT_RUN**（需 Ubuntu 14.04/16.04 + Pin；本机 6.12 不可跑）。
+**六基线**：2026-11-08 写这份清单时还是 NOT_RUN。2026-11-16 已跑完 31 个程序，2026-11-29 的拓展没有新跑实验。以 `DONE_vs_TODO_baselines.md` 为准。
 
 报告草稿（缺六基线）：`manifests/PERIOD_实验验证与结果分析_缺六基线_2026-11-07.md`
 
