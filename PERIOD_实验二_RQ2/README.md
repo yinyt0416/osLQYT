@@ -13,7 +13,7 @@
 - Chess WithState：仅 POINTER + 状态笔记（**不**打进 ~142 MiB 完整 log）
 - 2026-11-08 当晚六基线还是 NOT_RUN。2026-11-16 已在 Ubuntu 14.04 客户机上跑完 31 个程序，见 `results/baselines/结果表.md`
 - 2026-11-29 用这张表做了检出互补和首次发现开销，没有新跑实验，见 `results/baselines/extension_2026-11-29/拓展说明.md`
-- 六基线运行记录：`results/baselines/progress.log`
+- 六基线运行记录：`results/baselines/progress.log`。提交人 1240026714 谭鸿清。
 
 ## 重要：六基线需要旧内核 VM
 
