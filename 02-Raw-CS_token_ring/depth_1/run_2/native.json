@@ -1,0 +1,142 @@
+[
+  {
+    "seconds": 0.001927150005940348,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0013549119903473184,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0016788209904916584,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.001689985001576133,
+    "returncode": -6,
+    "timeout": false,
+    "program_error": true,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0016811940004117787,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0013085460086585954,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0014477839868050069,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.001393375001498498,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0015514370024902746,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.001511201000539586,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0016222730046138167,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0016232549969572574,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0014118859980953857,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.001451181000447832,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0015018830017652363,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0014950399927329272,
+    "returncode": -6,
+    "timeout": false,
+    "program_error": true,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0013955650065327063,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.001398412001435645,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0013874989963369444,
+    "returncode": 0,
+    "timeout": false,
+    "program_error": false,
+    "tool_error": false
+  },
+  {
+    "seconds": 0.0015353790076915175,
+    "returncode": -6,
+    "timeout": false,
+    "program_error": true,
+    "tool_error": false
+  }
+]

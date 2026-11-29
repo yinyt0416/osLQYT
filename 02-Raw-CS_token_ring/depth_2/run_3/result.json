@@ -1,0 +1,56 @@
+{
+  "subject": "CS_token_ring",
+  "depth": 2,
+  "repeat": 3,
+  "status": "COMPLETE",
+  "search_wall_s": 1.2718789529899368,
+  "schedules_observed": 40,
+  "completed_target_invocations": 40,
+  "tool_reported_error_interleavings": 8,
+  "first_bug_schedule": 3,
+  "first_bug_wall_s": 0.24507253599585965,
+  "native_valid": true,
+  "native_s": 0.0016296420493745246,
+  "tool_s": 0.0254153148518526,
+  "slowdown": 15.59564252874261,
+  "partial_call_slowdown": 15.59564252874261,
+  "target_timeouts": 0,
+  "tool_errors": 0,
+  "exit_code": 0,
+  "budget": 10000,
+  "wall_cap_s": 300,
+  "target_timeout_s": 5,
+  "command": [
+    "python3",
+    "-u",
+    "/workdir/rq3-depth-20261129/runner/run_PDS_depth.py",
+    "-y",
+    "-z",
+    "-d",
+    "2",
+    "-f",
+    "10000",
+    "-t",
+    "5",
+    "./program"
+  ],
+  "source_manifest": {
+    "command": [
+      "clang",
+      "-O0",
+      "-g",
+      "/workdir/rq3-unified20261120v2/subjects/CS_token_ring/token_ring_bad.c",
+      "-o",
+      "/workdir/rq3-unified20261120v2/subjects/CS_token_ring/native",
+      "-pthread",
+      "-ldl"
+    ],
+    "source_hashes": {
+      "token_ring_bad.c": "f262791a433b71719742d29c118a287e0d7d6a3e9239baa46708f6301350a1ae",
+      "common.inc": "49d6dc80a0e86f70b1fbaee667d8ece550dbe54fdc4255d3d286952ee3343a0a"
+    },
+    "asan": false
+  },
+  "binary_sha256": "db7bb6f98d8c86fb898b593d27d7b8ba8e56aba10cc7e647cd76763f83ffb219",
+  "native_sha256": "2b65491eaae40939564bb293afb67548248b9e0615c13ad2529e1e68287a5134"
+}
