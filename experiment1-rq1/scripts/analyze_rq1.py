@@ -2,6 +2,7 @@
 """Validate and aggregate the three RQ1 runs using only the Python standard library."""
 
 import csv
+import argparse
 import math
 import re
 import statistics
@@ -12,7 +13,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 EVIDENCE = ROOT / "evidence"
-RUNS = EVIDENCE / "runs"
 RUN_IDS = ("run_1", "run_2", "run_3")
 METRICS = ("errors", "schedules", "first_bug_sched", "duration_s")
 TEST_RE = re.compile(r"test [0-9]+(?::| for prefix .*:)")
@@ -53,10 +53,10 @@ def mean_sd(values):
     return statistics.mean(usable), statistics.stdev(usable) if len(usable) > 1 else 0.0
 
 
-def validate_and_collect():
+def validate_and_collect(runs_dir):
     all_rows = []
     for run_id in RUN_IDS:
-        run_dir = RUNS / run_id
+        run_dir = runs_dir / run_id
         rows = read_summary(run_dir / "rq1_summary.tsv")
         if len(rows) != 16:
             raise ValueError(f"{run_id}: expected 16 result rows, found {len(rows)}")
@@ -76,7 +76,30 @@ def validate_and_collect():
                     f"{run_id} {key}: summary schedules={row['schedules']}, "
                     f"log schedules={log_schedules}"
                 )
+            log_lines = log_text.splitlines()
+            error_totals = re.findall(r"Total Error Interleavings: ([0-9]+)", log_text)
+            log_errors = error_totals[-1] if error_totals else "0"
+            first_error_line = next(
+                (index for index, line in enumerate(log_lines) if "[Error Found]" in line),
+                None,
+            )
+            log_first = "NA" if first_error_line is None else str(
+                sum(1 for line in log_lines[:first_error_line] if TEST_RE.search(line))
+            )
+            if row["errors"] != log_errors:
+                raise ValueError(
+                    f"{run_id} {key}: summary errors={row['errors']}, log errors={log_errors}"
+                )
+            if row["first_bug_sched"] != log_first:
+                raise ValueError(
+                    f"{run_id} {key}: summary first_bug_sched={row['first_bug_sched']}, "
+                    f"log first_bug_sched={log_first}"
+                )
+            if "End Testing!" not in log_text:
+                raise ValueError(f"{run_id} {key}: log has no End Testing marker")
             all_rows.append({"run_id": run_id, **row, "log_schedules": log_schedules})
+        if len(seen) != 16:
+            raise ValueError(f"{run_id}: expected 16 unique subject/mode pairs, found {len(seen)}")
     return all_rows
 
 
@@ -228,7 +251,15 @@ def make_svg(stats, path):
 
 
 def main():
-    all_rows = validate_and_collect()
+    parser = argparse.ArgumentParser(description="Validate and aggregate retained RQ1 runs")
+    parser.add_argument(
+        "--runs-dir",
+        type=Path,
+        default=ROOT / "evidence" / "runs",
+        help="directory containing run_1, run_2 and run_3 (default: evidence/runs)",
+    )
+    args = parser.parse_args()
+    all_rows = validate_and_collect(args.runs_dir)
     all_fields = [
         "run_id",
         "subject",

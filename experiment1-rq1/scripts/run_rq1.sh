@@ -1,5 +1,5 @@
 #!/bin/bash
-set -u
+set -euo pipefail
 source "$(cd "$(dirname "$0")" && pwd)/env.sh"
 STAGE="${1:-all}"
 RUN_DIR="${RUN_DIR:-$OUT_DIR/rq1}"

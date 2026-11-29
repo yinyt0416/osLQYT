@@ -72,6 +72,8 @@ The strongest reproduced evidence is the total explored schedule count. It is de
 
 The available evidence does not establish a single cause for the first-bug and buggy-schedule differences. Plausible factors include the different CPU/kernel environment and the fact that the runnable official image contains PERIOD commit `b6f72a7...`, while the separately recorded repository reference is `cb8deb9...`. Because no controlled run changes only one of these factors, attributing the discrepancies to either factor would be speculation.
 
+The first-bug metric gives a narrower result than the total schedule metric. Among the six selected subjects with more than two threads, Period found the first bug earlier than Serial for `reorder_3`, `reorder_4`, `token_ring`, and `wronglock_3`, but later for `account` (10 versus 4) and `lazy01` (6.000 ± 1.732 versus 4). Thus, the paper's stronger statement that Period always reaches the first bug in fewer schedules is not reproduced on this subset, even though the schedule-space reduction is reproduced. These values are recomputed and checked against the per-run logs by `scripts/analyze_rq1.py`.
+
 The bluetooth_driver Period run that explored 210 schedules is retained rather than discarded. Its summary count equals the raw log count, so it is treated as observed run-to-run variation.
 
 ## Claim judgment

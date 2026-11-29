@@ -87,3 +87,12 @@ done
 
 echo "==== RQ1 DONE $(date -Is) ====" | tee -a "$summary"
 cat "$summary"
+
+# Do not report a successful container run when a subject was blocked,
+# failed to build, timed out, or otherwise failed to finish.
+row_count=$(awk 'NR > 1 && NF {count++} END {print count+0}' "$summary")
+bad_count=$(awk -F '\t' 'NR > 1 && NF && $10 !~ /^(OK|BUGS_OK)$/ {count++} END {print count+0}' "$summary")
+if [ "$row_count" -ne 16 ] || [ "$bad_count" -ne 0 ]; then
+  echo "RQ1 validation failed: rows=$row_count bad_statuses=$bad_count" >&2
+  exit 1
+fi

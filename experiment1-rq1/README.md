@@ -39,11 +39,11 @@ The container provides Ubuntu 18.04.5, GCC 7.5.0, Clang/LLVM 10.0.0, and Python 
 Obtain and pin the image:
 
 ```bash
-docker pull wcventure/period:stable
-docker image inspect wcventure/period:stable --format '{{.Id}}'
+docker pull wcventure/period@sha256:8f47d8b9148f2db579627842026e722d0f205ddeab13e70ee41a8df3dbd59fbc
+docker image inspect wcventure/period@sha256:8f47d8b9148f2db579627842026e722d0f205ddeab13e70ee41a8df3dbd59fbc --format '{{json .RepoDigests}}'
 ```
 
-The final command must report the digest shown above before results are compared.
+The final command must include the digest shown above before results are compared. `.Id` is an image config ID; use `RepoDigests` for the pulled manifest digest.
 
 ## Run one repetition
 
