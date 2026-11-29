@@ -1,0 +1,3 @@
+sched_setattr error
+: Invalid argument
+timeout: the monitored command dumped core
