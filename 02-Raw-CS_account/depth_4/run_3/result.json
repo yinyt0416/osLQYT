@@ -1,0 +1,55 @@
+{
+  "subject": "CS_account",
+  "depth": 4,
+  "repeat": 3,
+  "status": "COMPLETE",
+  "search_wall_s": 4.9333120999945095,
+  "schedules_observed": 171,
+  "completed_target_invocations": 171,
+  "tool_reported_error_interleavings": 72,
+  "first_bug_schedule": 10,
+  "first_bug_wall_s": 0.36722347399336286,
+  "native_valid": true,
+  "native_s": 0.0015058181517815683,
+  "tool_s": 0.026738908947397798,
+  "slowdown": 17.75706377012548,
+  "partial_call_slowdown": 17.75706377012548,
+  "target_timeouts": 0,
+  "tool_errors": 0,
+  "exit_code": 0,
+  "budget": 10000,
+  "wall_cap_s": 300,
+  "target_timeout_s": 5,
+  "command": [
+    "python3",
+    "-u",
+    "/workdir/rq3-depth-20261129/runner/run_PDS_depth.py",
+    "-y",
+    "-z",
+    "-d",
+    "4",
+    "-f",
+    "10000",
+    "-t",
+    "5",
+    "./program"
+  ],
+  "source_manifest": {
+    "command": [
+      "clang",
+      "-O0",
+      "-g",
+      "/workdir/rq3-unified20261120v2/subjects/CS_account/account_bad.c",
+      "-o",
+      "/workdir/rq3-unified20261120v2/subjects/CS_account/native",
+      "-pthread",
+      "-ldl"
+    ],
+    "source_hashes": {
+      "account_bad.c": "413424234eb2832befb0d79f30a3625cab451e69f6a6579986f70116ed91e618"
+    },
+    "asan": false
+  },
+  "binary_sha256": "00b687064c4ce3ecbee4c60b3112df75608ed7b71971880e408d12cfe12a4867",
+  "native_sha256": "6c7680ef23dbd32981b89bbe04e10345178af0d78b2731832c65c538ac701646"
+}
