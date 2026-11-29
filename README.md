@@ -8,9 +8,9 @@
 
 | 部分 | 实验内容 | 主要结果与入口 |
 | --- | --- | --- |
-| **RQ1 · 调度空间** | 8 个 SCTBench 程序，Period 与 Serial 各独立运行 3 次 | 共 48 份原始日志；16 组总调度数中 15 组与论文 Table 2 一致。[英文报告](https://github.com/yinyt0416/osLQYT/blob/rq1-yinyuting-1240017048/experiment1-rq1/RQ1_REPORT.md) · [统计与日志](https://github.com/yinyt0416/osLQYT/tree/rq1-yinyuting-1240017048/experiment1-rq1/evidence) |
-| **RQ2 · 缺陷检出** | PERIOD 的 CVE、SCTBench 测量，以及 IPB、IDB、DFS、PCT、Random、Maple 六种基线 | 保存 PERIOD 汇总、运行脚本和 31 个已构建程序的六基线结果。[六基线结果表](https://github.com/yinyt0416/osLQYT/blob/rq2/PERIOD_%E5%AE%9E%E9%AA%8C%E4%BA%8C_RQ2_git%E6%8F%90%E4%BA%A4_2026-11-08/results/baselines/%E7%BB%93%E6%9E%9C%E8%A1%A8.md) |
-| **RQ3 · 运行开销** | Period/native 测量、CVE 十轮配对、SCTBench 基线和九程序多次测量 | CVE-2017-6346 的有效配对样本得到 53.66 ± 17.89 倍单次调用 slowdown；两套 RQ3 协议分别记录。[RQ3 总览](https://github.com/yinyt0416/osLQYT/blob/rq3_1240025809_qinleini/rq3_first_submission_addition/reports/rq3-summary.md) |
+| **RQ1调度空间** | 8 个 SCTBench 程序，Period 与 Serial 各独立运行 3 次 | 共 48 份原始日志；16 组总调度数中 15 组与论文 Table 2 一致。[英文报告](https://github.com/yinyt0416/osLQYT/blob/rq1-yinyuting-1240017048/experiment1-rq1/RQ1_REPORT.md) · [统计与日志](https://github.com/yinyt0416/osLQYT/tree/rq1-yinyuting-1240017048/experiment1-rq1/evidence) |
+| **RQ2缺陷检出** | PERIOD 的 CVE、SCTBench 测量，以及 IPB、IDB、DFS、PCT、Random、Maple 六种基线 | 保存 PERIOD 汇总、运行脚本和 31 个已构建程序的六基线结果。[六基线结果表](https://github.com/yinyt0416/osLQYT/blob/rq2/PERIOD_%E5%AE%9E%E9%AA%8C%E4%BA%8C_RQ2_git%E6%8F%90%E4%BA%A4_2026-11-08/results/baselines/%E7%BB%93%E6%9E%9C%E8%A1%A8.md) |
+| **RQ3运行开销** | Period/native 测量、CVE 十轮配对、SCTBench 基线和九程序多次测量 | CVE-2017-6346 的有效配对样本得到 53.66 ± 17.89 倍单次调用 slowdown；两套 RQ3 协议分别记录。[RQ3 总览](https://github.com/yinyt0416/osLQYT/blob/rq3_1240025809_qinleini/rq3_first_submission_addition/reports/rq3-summary.md) |
 | **Extension · 线程规模与搜索深度** | `reorder_n` 五个规模各 5 轮；3 个程序 × 4 个深度 × 3 轮 | 规模实验记录完整的 25 组配对与逐轮日志；深度实验提供 36 轮原始记录、统计和分析脚本。[规模实验](https://github.com/yinyt0416/osLQYT/blob/rq3_1240025809_qinleini/rq3_first_submission_addition/reports/rq3-extension-scale.md) |
 
 RQ1 的 `token_ring` 总调度数为 Period **232**、Serial **2424**；`wronglock_3` 为 **172**、**1320**。这两个例子直观展示了并行调度对所测多线程程序的搜索空间缩减。各对象的均值、样本标准差、绝对差异和相对差异见 [Paper vs. Ours 数据表](https://github.com/yinyt0416/osLQYT/blob/rq1-yinyuting-1240017048/experiment1-rq1/evidence/paper_vs_ours.tsv)。
