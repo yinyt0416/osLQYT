@@ -1,0 +1,44 @@
+{
+  "completed_at": "2026-11-29T19:00:07.268202+08:00",
+  "formal_audit": {
+    "passed": true,
+    "formal_slots": 36,
+    "native_invocations": 720,
+    "completed_controlled_invocations": 6099,
+    "retained_error_interleaving_records": 1291,
+    "statuses": {
+      "COMPLETE": 36
+    },
+    "checks": [
+      "36 unique planned slots",
+      "Raw schedule lines and final round counter",
+      "Bug hooks vs runner log vs saved assertion evidence",
+      "Native means and latency ratios",
+      "First bug positions and timestamps",
+      "Depth flags and fixed -z",
+      "Source and binary hashes",
+      "Archive result JSON equals extracted result JSON",
+      "Native and controlled tool/timeout diagnostics"
+    ]
+  },
+  "original_csv_recheck": {
+    "unique_primary_slots": 450,
+    "statuses": {
+      "OK": 400,
+      "TIMEOUT": 50
+    },
+    "slowdown_mean_and_sample_sd_match_committed_summary": true,
+    "scope": "CSV-level recheck; does not assert a new raw-log audit of the historical package"
+  },
+  "report_pages": 6,
+  "all_report_pages_rendered_and_visually_inspected": true,
+  "replay_check": {
+    "status": "COMPLETE",
+    "subject": "CS_reorder_4",
+    "depth": 2,
+    "schedules": 25,
+    "error_records": 3,
+    "independent_container_directory": true
+  },
+  "note": "Replay and pilot observations are excluded from the 36 formal runs. No remote repository mutation was performed."
+}

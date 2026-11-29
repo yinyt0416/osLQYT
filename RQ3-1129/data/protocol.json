@@ -1,0 +1,47 @@
+{
+  "experiment": "RQ3 search-depth sensitivity",
+  "author": "Yuchen Li (1240016951)",
+  "subjects": [
+    "CS_account",
+    "CS_reorder_4",
+    "CS_token_ring"
+  ],
+  "depths": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "repeats": 3,
+  "schedule_budget": 10000,
+  "search_wall_cap_s": 300,
+  "target_timeout_s": 5,
+  "native_calls_per_pair": 20,
+  "full_deep_run": true,
+  "order": "repeat-major, cyclic depth rotation; subjects cyclically rotated between repeats",
+  "seed": "not used: systematic scheduler; OS interleavings remain nondeterministic",
+  "primary_metrics": [
+    "search_wall_s",
+    "first_bug_wall_s",
+    "schedules_observed",
+    "tool_reported_error_interleavings"
+  ],
+  "secondary_metric": "mean completed target invocation latency / paired mean native latency",
+  "statuses": [
+    "COMPLETE",
+    "BUDGET_REACHED",
+    "WALL_TIMEOUT",
+    "TARGET_TIMEOUTS",
+    "TOOL_ERROR",
+    "RUNNER_ERROR",
+    "INCOMPLETE"
+  ],
+  "limitations": [
+    "Error interleavings are not distinct defects",
+    "Initialization/import time included in search and first-bug wall time",
+    "Process invocation counts include initialization and retests; schedule count parsed separately",
+    "Noncomplete slowdown excluded from complete-search summaries; partial values retained separately",
+    "Reuses the instrumented and native binaries from prior RQ3; source and binary hashes retained",
+    "Flag -z is fixed at all depths: default PERIOD skips stage-1 schedules at depth >=4; this is a full-deep-run sensitivity extension"
+  ]
+}
