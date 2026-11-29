@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "formal_slots": 36,
+  "native_invocations": 720,
+  "completed_controlled_invocations": 6099,
+  "retained_error_interleaving_records": 1291,
+  "statuses": {
+    "COMPLETE": 36
+  },
+  "checks": [
+    "36 unique planned slots",
+    "Raw schedule lines and final round counter",
+    "Bug hooks vs runner log vs saved assertion evidence",
+    "Native means and latency ratios",
+    "First bug positions and timestamps",
+    "Depth flags and fixed -z",
+    "Source and binary hashes",
+    "Archive result JSON equals extracted result JSON",
+    "Native and controlled tool/timeout diagnostics"
+  ]
+}
