@@ -35,7 +35,7 @@ docker tag wcventure/period:stable period:latest
 ## 一键开跑
 
 ```bash
-cd PERIOD_实验二_RQ2_git提交_2026-11-08
+cd PERIOD_实验二_RQ2
 
 # PERIOD 自身
 bash run_queue.sh period          # smoke → CVE → SCTBench → CB fixed

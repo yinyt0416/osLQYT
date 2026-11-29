@@ -23,7 +23,7 @@ RQ1 的 `token_ring` 总调度数为 Period **232**、Serial **2424**；`wronglo
 .
 ├── README.md                                  项目入口与运行说明
 ├── experiment1-rq1/                          RQ1 脚本、环境、三轮日志及分析
-├── PERIOD_实验二_RQ2_git提交_2026-11-08/        RQ2 脚本、汇总和六基线结果
+├── PERIOD_实验二_RQ2/        RQ2 脚本、汇总和六基线结果
 ├── rq3_first_submission_addition/            RQ3 CVE、SCTBench 与规模实验
 ├── RQ3-GitHub-results-20261120/              九程序 RQ3 原始测量包
 ├── 01-RQ3-Depth-Extension-Submission/       搜索深度实验脚本、统计和报告
@@ -77,7 +77,7 @@ python3 scripts/analyze_rq1.py
 ### RQ2：PERIOD 测试队列
 
 ```bash
-cd PERIOD_实验二_RQ2_git提交_2026-11-08
+cd PERIOD_实验二_RQ2
 docker tag wcventure/period@sha256:8f47d8b9148f2db579627842026e722d0f205ddeab13e70ee41a8df3dbd59fbc period:latest
 bash run_queue.sh smoke
 bash run_queue.sh period
@@ -101,7 +101,7 @@ docker exec -it period-rq3-local bash /tmp/rq3-repeat10/run_rq3_repeat10.sh
 | 结果 | 原始记录 | 统计与图表 |
 | --- | --- | --- |
 | RQ1 三次独立运行 | `experiment1-rq1/evidence/runs/run_1..3/logs/` | `experiment1-rq1/evidence/rq1_stats.tsv`、`paper_vs_ours.tsv`、`rq1_schedule_counts.svg` |
-| RQ2 PERIOD 与六基线 | `PERIOD_实验二_RQ2_git提交_2026-11-08/prior_results/`、`results/baselines/` | `summary_full_final.tsv`、六种基线 TSV、`结果表.md` |
+| RQ2 PERIOD 与六基线 | `PERIOD_实验二_RQ2/prior_results/`、`results/baselines/` | `summary_full_final.tsv`、六种基线 TSV、`结果表.md` |
 | RQ3 CVE 十轮配对 | `rq3_first_submission_addition/results/rq3/repeat10/` | `rq3_repeat10_rounds.csv`、`rq3_repeat10_summary.json` |
 | RQ3 线程规模扩展 | `rq3_first_submission_addition/results/rq3/extension/formal/logs/` | `rq3_scale_rounds.csv`、`rq3_scale_summary.csv` |
 | RQ3 九程序与深度实验 | `RQ3-GitHub-results-20261120/raw/`、`02-Raw-CS_*/`、`RQ3-1129/data/` | `01-RQ3-Depth-Extension-Submission/scripts/`、`RQ3-1129/scripts/`、`figures/` |

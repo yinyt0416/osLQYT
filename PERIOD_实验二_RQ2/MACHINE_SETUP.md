@@ -20,7 +20,7 @@ sudo usermod -aG docker "$USER"   # 重新登录后
 docker pull wcventure/period:stable
 docker tag wcventure/period:stable period:latest
 
-cd PERIOD_实验二_RQ2_git提交_2026-11-08
+cd PERIOD_实验二_RQ2
 bash -n run_queue.sh scripts/*.sh
 bash run_queue.sh smoke
 ```
