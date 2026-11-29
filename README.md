@@ -109,7 +109,7 @@ docker exec -it period-rq3-local bash /tmp/rq3-repeat10/run_rq3_repeat10.sh
 ## 来源与贡献
 
 - 上游代码：[wcventure/PERIOD](https://github.com/wcventure/PERIOD)，[MIT License](https://github.com/wcventure/PERIOD/blob/main/LICENSE)。准备实验时记录的上游参考提交：`cb8deb9a176e5bb292d70d46557dd61dc0e98069`；RQ1 官方镜像内实际代码提交：`b6f72a7b06d01ffa7114b640312873ec2578a5ea`。
-- **殷雨婷（1240017048）：** RQ1 Serial 脚本修正、三次独立运行、统计及 Paper vs. Ours 对照。
+- **殷雨婷（1240017048）：** RQ1 Serial 脚本修正、三次独立运行、统计及 Paper vs. Ours 对照，以及仓库管理。
 - **谭鸿清（1240026714）：** RQ2 复现脚本、PERIOD 结果整理及六基线测量。
 - **覃蕾霓（1240025809）：** 论文主张整理，RQ3 CVE、SCTBench 基线与线程规模扩展。
 - **李雨辰（1240016951）：** Introduction、九程序 RQ3 测量、搜索深度扩展及英文 RQ3 报告。
