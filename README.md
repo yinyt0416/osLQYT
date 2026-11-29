@@ -23,7 +23,7 @@ RQ1 的 `token_ring` 总调度数为 Period **232**、Serial **2424**；`wronglo
 .
 ├── README.md                                  项目入口与运行说明
 ├── experiment1-rq1/                          RQ1 脚本、环境、三轮日志及分析
-├── PERIOD_实验二_RQ2/        RQ2 脚本、汇总和六基线结果
+├── PERIOD_实验二_RQ2/                        RQ2 脚本、汇总和六基线结果
 ├── rq3_first_submission_addition/            RQ3 CVE、SCTBench 与规模实验
 ├── RQ3-GitHub-results-20261120/              九程序 RQ3 原始测量包
 ├── 01-RQ3-Depth-Extension-Submission/       搜索深度实验脚本、统计和报告
