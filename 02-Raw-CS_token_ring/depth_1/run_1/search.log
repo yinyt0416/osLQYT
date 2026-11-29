@@ -1,0 +1,46 @@
+opts: [('-y', ''), ('-z', ''), ('-d', '1'), ('-f', '10000'), ('-t', '5')]
+args: ['./program']
+bugDepth: 1
+runs_limit: 10000
+subprocessTimeout: 5
+
+
+[4;36mPerform Dry Run![0m
+
+[4;36mPerform DBDS Run with default system scheduling![0m
+
+--------------------------------------
+Runtime: 7110
+ThreadNum:  4
+MaxKpNum:  3
+TupleScheduling: 0
+kpNumArray: 3 3 3 3 
+prefix: []
+coverage_hashID: 81
+--------------------------------------
+Enter 'debug' to view the debug information
+Consider all variables
+
+[4;36mStart Testing![0m
+Targeting bugs that bug depth = 1 . Iterate for 2 periods
+[4;36mtest 0001:[0m [[0, 0, 0], [1, 1, 1, 2, 2, 2, 3, 3, 3]]
+[4;36mtest 0002:[0m [[1, 1, 1], [0, 0, 0, 2, 2, 2, 3, 3, 3]]
+[31m	[Error Found]: NO.1 assertion failed[0m
+[31m	The interleavings saved in out_program_1/Errors/000001_0000002_assertion-failed [0m
+[4;36mtest 0003:[0m [[2, 2, 2], [0, 0, 0, 1, 1, 1, 3, 3, 3]]
+[31m	[Error Found]: NO.2 assertion failed[0m
+[31m	The interleavings saved in out_program_1/Errors/000002_0000003_assertion-failed [0m
+[4;36mtest 0004:[0m [[3, 3, 3], [0, 0, 0, 1, 1, 1, 2, 2, 2]]
+[4;36mEnd Testing!
+[0m
+[1;35m
+Total Error Interleavings: 2
+Total Timeouts Interleavings: 0
+2 status found:
+	 [0, -6]
+0 results found:
+--------------------------------------------------
+	Last New Find		Total
+Round	0			4
+Time	00:00:00.00000		00:00:00.09962
+[0m

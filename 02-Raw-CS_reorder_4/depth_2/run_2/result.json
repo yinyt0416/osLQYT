@@ -1,0 +1,55 @@
+{
+  "subject": "CS_reorder_4",
+  "depth": 2,
+  "repeat": 2,
+  "status": "COMPLETE",
+  "search_wall_s": 0.46663208000245504,
+  "schedules_observed": 25,
+  "completed_target_invocations": 25,
+  "tool_reported_error_interleavings": 3,
+  "first_bug_schedule": 9,
+  "first_bug_wall_s": 0.2602954640024109,
+  "native_valid": true,
+  "native_s": 0.0016950512545008678,
+  "tool_s": 0.009029806560720317,
+  "slowdown": 5.327158418805025,
+  "partial_call_slowdown": 5.327158418805025,
+  "target_timeouts": 0,
+  "tool_errors": 0,
+  "exit_code": 0,
+  "budget": 10000,
+  "wall_cap_s": 300,
+  "target_timeout_s": 5,
+  "command": [
+    "python3",
+    "-u",
+    "/workdir/rq3-depth-20261129/runner/run_PDS_depth.py",
+    "-y",
+    "-z",
+    "-d",
+    "2",
+    "-f",
+    "10000",
+    "-t",
+    "5",
+    "./program"
+  ],
+  "source_manifest": {
+    "command": [
+      "clang",
+      "-O0",
+      "-g",
+      "/workdir/rq3-unified20261120v2/subjects/CS_reorder_4/reorder_4_bad.c",
+      "-o",
+      "/workdir/rq3-unified20261120v2/subjects/CS_reorder_4/native",
+      "-pthread",
+      "-ldl"
+    ],
+    "source_hashes": {
+      "reorder_4_bad.c": "db96fa9fbcf88dd002d9d86ef499a70694719dba8769e76535fdfe9c643687d5"
+    },
+    "asan": false
+  },
+  "binary_sha256": "bf30484247e1bfb3e821d535f1e2200b9e0ecb2783d22888f260364ba5d2150a",
+  "native_sha256": "56029d0a15424c820c398964234ed6cb06359734616134969a29835c49832f86"
+}
