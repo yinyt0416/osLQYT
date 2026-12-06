@@ -1,0 +1,21 @@
+{
+  "assertion_alignment": true,
+  "cpu_native": 0.49504950495049505,
+  "cpu_period": 8.983214414669382,
+  "cpu_warmup": 0.08250825082508251,
+  "first_bug_s": 0.6610850189999979,
+  "first_bug_schedule": 9,
+  "load": 0,
+  "native_calls": 20,
+  "native_s": 0.0019412482999982216,
+  "native_status": "OK",
+  "period_s": 0.06784836854999952,
+  "round": 1,
+  "schedules": 100,
+  "search_status": "OK",
+  "search_wall_s": 6.984803462000002,
+  "slowdown": 34.950896570037784,
+  "stage": "formal",
+  "target_timeouts": 0,
+  "tool_errors": 0
+}

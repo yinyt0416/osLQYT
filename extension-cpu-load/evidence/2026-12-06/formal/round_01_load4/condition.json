@@ -1,0 +1,23 @@
+{
+  "cpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "load": 4,
+  "order": [
+    "native",
+    "Period"
+  ],
+  "repeat": 14,
+  "round": 1,
+  "stage": "formal",
+  "worker_pids": [
+    2963,
+    2964,
+    2965,
+    2966
+  ],
+  "workers_alive": true
+}

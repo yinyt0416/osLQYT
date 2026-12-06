@@ -1,0 +1,41 @@
+﻿Linux 3789329fc7ec 6.18.40.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Fri Jul 31 22:12:15 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+4
+Cpus_allowed_list:	0-3
+b6f72a7b06d01ffa7114b640312873ec2578a5ea
+Architecture:        x86_64
+CPU op-mode(s):      32-bit, 64-bit
+Byte Order:          Little Endian
+CPU(s):              4
+On-line CPU(s) list: 0-3
+Thread(s) per core:  2
+Core(s) per socket:  2
+Socket(s):           1
+NUMA node(s):        1
+Vendor ID:           AuthenticAMD
+CPU family:          25
+Model:               117
+Model name:          AMD Ryzen 9 8945HS w/ Radeon 780M Graphics
+Stepping:            2
+CPU MHz:             3992.228
+BogoMIPS:            7984.45
+Virtualization:      AMD-V
+Hypervisor vendor:   Microsoft
+Virtualization type: full
+L1d cache:           32K
+L1i cache:           32K
+L2 cache:            1024K
+L3 cache:            16384K
+NUMA node0 CPU(s):   0-3
+Flags:               fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm
+              total        used        free      shared  buff/cache   available
+Mem:           7587         614        5646          26        1326        6800
+Swap:          2048           0        2048
+Python 3.6.9
+clang version 10.0.0 
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /workdir/PERIOD/clang+llvm/bin
+    PID COMMAND         COMMAND
+      1 tail            tail -f /dev/null
+  14469 bash            bash -c uname -a; nproc; grep Cpus_allowed_list /proc/self/status; git -C /workdir/PERIOD rev-parse HEAD; lscpu; free -m; python3 --version; clang --version; ps -eo pid,comm,args
+  14483 ps              ps -eo pid,comm,args

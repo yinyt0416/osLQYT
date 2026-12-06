@@ -1,0 +1,16 @@
+{
+  "command": [
+    "clang",
+    "-O0",
+    "-g",
+    "/workdir/cpu-load-study/subjects/CS_reorder_4/reorder_4_bad.c",
+    "-o",
+    "/workdir/cpu-load-study/subjects/CS_reorder_4/native",
+    "-pthread",
+    "-ldl"
+  ],
+  "source_hashes": {
+    "reorder_4_bad.c": "db96fa9fbcf88dd002d9d86ef499a70694719dba8769e76535fdfe9c643687d5"
+  },
+  "asan": false
+}

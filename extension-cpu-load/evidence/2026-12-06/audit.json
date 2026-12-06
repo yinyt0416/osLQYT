@@ -1,0 +1,236 @@
+[
+  {
+    "pair": "formal\\round_01_load0",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_01_load2",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_01_load4",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_02_load0",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_02_load2",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_02_load4",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_03_load0",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_03_load2",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_03_load4",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_04_load0",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_04_load2",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_04_load4",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_05_load0",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_05_load2",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_05_load4",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_06_load0",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_06_load2",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  },
+  {
+    "pair": "formal\\round_06_load4",
+    "checks": {
+      "native_calls_match": true,
+      "schedule_count_matches": true,
+      "positive_durations": true,
+      "first_assertion_matches_log": true,
+      "first_time_recomputed": true,
+      "search_finished_marker": true
+    },
+    "raw_calls": 100,
+    "unique_schedules": 100
+  }
+]

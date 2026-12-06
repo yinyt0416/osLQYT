@@ -1,0 +1,8 @@
+{
+  "action": "prepare",
+  "source_hashes": {
+    "reorder_4_bad.c": "db96fa9fbcf88dd002d9d86ef499a70694719dba8769e76535fdfe9c643687d5"
+  },
+  "status": "READY",
+  "subject": "CS_reorder_4"
+}

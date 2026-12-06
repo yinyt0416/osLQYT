@@ -1,0 +1,22 @@
+{
+  "backend": "period",
+  "budget": 10000,
+  "completed_executions": 100,
+  "exit_code": 0,
+  "log_dir": "/workdir/cpu-load-study/runs/CS_reorder_4/Period/12",
+  "mean_execution_s": 0.06709472181000009,
+  "native_batch": "",
+  "program_error_executions": 12,
+  "repeat": 12,
+  "schedule_definition": "completed_target_invocations_including_retests_and_repeated_bounds",
+  "search_wall_s": 6.892907511999994,
+  "status": "OK",
+  "subject": "CS_reorder_4",
+  "target_timeout_s": 5,
+  "target_timeouts": 0,
+  "timing_definition": "mean_target_process_invocation_latency_including_launcher",
+  "tool": "Period",
+  "tool_error_executions": 0,
+  "tool_reported_errors": 12,
+  "wall_timeout_s": 300
+}
