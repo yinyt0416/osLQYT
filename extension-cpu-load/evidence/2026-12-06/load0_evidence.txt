@@ -1,0 +1,23 @@
+﻿PERIOD CPU load experiment - ACTUAL RECORDED RESULTS
+D:\Rox\course\os\PERIOD_CPU负载实验\run_20261206_163347\valid
+
+Background processes: 0 | CPUs: 4 | Independent pairs: 6
+Target assertions: 6/6 | Complete searches: 6/6
+First assertion schedule: 9.000 | Schedules: 100.000
+First assertion time: 0.593923 +/- 0.044998 s
+Same-load slowdown: 33.808 +/- 1.244 x
+CPU busy during warmup: 0.07 %
+CPU busy during PERIOD: 8.69 %
+Tool errors: 0 | Target timeouts: 0
+
+round  first_bug_s  slowdown  status  alignment
+    1     0.661085    34.951      OK  True
+    2     0.588523    34.676      OK  True
+    3     0.564880    33.381      OK  True
+    4     0.548461    32.242      OK  True
+    5     0.564292    32.567      OK  True
+    6     0.636299    35.033      OK  True
+
+Source: formal/round_XX_load0/pair.json
+Raw assertions and schedules: Period/search.log
+Raw time samples: Period/executions.jsonl

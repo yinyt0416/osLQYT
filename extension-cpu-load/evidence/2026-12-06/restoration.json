@@ -1,0 +1,7 @@
+{
+  "docker_cpu_count": 16,
+  "temporary_wslconfig_exists": false,
+  "active_containers": [],
+  "background_processes_reaped_per_pair": true,
+  "evidence": "Each formal and pilot folder contains cleanup.json; environment.txt contains final container process listing."
+}

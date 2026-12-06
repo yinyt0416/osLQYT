@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/
+browser_profile/
+**/Period/program
+**/prepared_subject/native
+**/prepared_subject/instrumented
+*.npz
+*.o
+*.so
+*.exe
+artifacts.tar.gz
+/CPU_Load_Extension_Report_EN.pdf
+/scripts/build_report.py
